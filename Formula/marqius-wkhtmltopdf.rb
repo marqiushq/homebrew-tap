@@ -3,9 +3,9 @@
 class MarqiusWkhtmltopdf < Formula
   desc "Drop-in wkhtmltopdf replacement for HTML to PDF (commercial, 30-day trial)"
   homepage "https://marqius.com/wkhtmltopdf/"
-  url "https://marqius.com/download/marqius-wkhtmltopdf/0.12.18/marqius-wkhtmltopdf-linux-x86_64"
-  version "0.12.18"
-  sha256 "500a4181afd6750bace74e3e013c96d922f500815d93d8eda800fe8a373dac14"
+  url "https://marqius.com/download/marqius-wkhtmltopdf/0.12.19/marqius-wkhtmltopdf-linux-x86_64"
+  version "0.12.19"
+  sha256 "547572fd35568a62f62475451919f648e220e5bdc2fcebfbae94c62126ff11c7"
   license :cannot_represent
 
   livecheck do
@@ -15,8 +15,8 @@ class MarqiusWkhtmltopdf < Formula
 
   on_macos do
     on_arm do
-      url "https://marqius.com/download/marqius-wkhtmltopdf/0.12.18/marqius-wkhtmltopdf-macos-arm64"
-      sha256 "b7858fb7e9e523dd61fe497d9d8b00f42db6c77ec2c36932a5d3956f5f99a3fe"
+      url "https://marqius.com/download/marqius-wkhtmltopdf/0.12.19/marqius-wkhtmltopdf-macos-arm64"
+      sha256 "6a91276b20903a97892ca1f3c357d696fafba21fef8eda1d43b931e30ead54c2"
     end
 
     # the macOS build is for Apple silicon; for Intel Macs, write to hello@marqius.com
@@ -25,8 +25,8 @@ class MarqiusWkhtmltopdf < Formula
 
   on_linux do
     on_arm do
-      url "https://marqius.com/download/marqius-wkhtmltopdf/0.12.18/marqius-wkhtmltopdf-linux-arm64"
-      sha256 "ea12765dd1a476df0851fe18deb0a65eb4779b92100a99c8968cbcd8b76dc2db"
+      url "https://marqius.com/download/marqius-wkhtmltopdf/0.12.19/marqius-wkhtmltopdf-linux-arm64"
+      sha256 "8367b2036936d80a7f284db27339e7ec020eb4a14f0d14c98ae436f529ac28a9"
     end
   end
 
