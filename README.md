@@ -70,3 +70,7 @@ Not yet: there is no Intel build. Write to hello@marqius.com if you need one.
 marqius-wkhtmltopdf is commercial software from Simple AI LLC, free for 30 days from its first run; `marqius-wkhtmltopdf licence` shows the days left. After the trial, without a licence, each page carries one line, “Prepared by Marqius, Purchase Licence”: it never stops making PDFs. [Plans and licences](https://marqius.com/wkhtmltopdf-buy/).
 
 More about the program: [marqius-wkhtmltopdf](https://github.com/marqiushq/marqius-wkhtmltopdf). Questions: hello@marqius.com.
+
+## Also in this tap
+
+`brew install marqiushq/tap/marqius-pdftoepub`: Marqius PDF to EPUB (preview): print PDFs back into reflowable EPUB 3.
